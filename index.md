@@ -4,9 +4,9 @@
 
 Welcome to my Technical Writing Portfolio!
 
-I am a Technical Writer with 5+ years of experience creating clear, structured, and user-friendly documentation for software products and enterprise applications.
+When documentation is done right, support tickets drop and onboarding accelerates.
 
-I enjoy simplifying complex technical information and transforming it into meaningful content that helps users understand and use products effectively.
+Hi, I’m Shubhangi Phatangare. With 5+ years of experience as an Information Developer—including serving as the sole Technical Writer for enterprise software rollouts—I specialize in taking messy technical specifications and transforming them into crisp, user-first guides. Whether working in MS Word, Markdown, or AI-assisted drafting pipelines, I build documentation that scales with the product.
 
 ## About Me
 
