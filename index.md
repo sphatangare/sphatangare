@@ -6,7 +6,7 @@ Welcome to my Technical Writing Portfolio!
 
 When documentation is done right, support tickets drop and onboarding accelerates.
 
-Hi, I’m Shubhangi Phatangare. I have 5+ years of experience as an Information Developer—including serving as the sole Technical Writer for enterprise software rollouts. I specialize in taking messy technical specifications and transforming them into crisp, user-first guides. Whether working in MS Word, Markdown, or AI-assisted drafting pipelines, I build documentation that scales with the product.
+Hi, I’m Shubhangi Phatangare. I have 5+ years of experience as an Information Developer, including serving as the sole Technical Writer for enterprise software rollouts. I specialize in taking messy technical specifications and transforming them into crisp, user-first guides. Whether working in MS Word, Markdown, or AI-assisted drafting pipelines, I build documentation that scales with the product.
 
 ## About Me
 
